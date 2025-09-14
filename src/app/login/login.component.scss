@@ -1,0 +1,114 @@
+/* Full screen centered flex container */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card container */
+.login-card {
+  background: white;
+  padding: 2.5rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  width: 360px;
+  text-align: center;
+  color: #333;
+}
+
+/* Heading */
+.login-card h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #4a4a4a;
+}
+
+/* Input group container */
+.input-group {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+
+/* Inputs */
+.input-group input {
+  width: 100%;
+  padding: 12px 12px 12px 12px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  background: transparent;
+}
+
+/* Label styling */
+.input-group label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #aaa;
+  font-size: 1rem;
+  pointer-events: none;
+  transition: 0.3s ease all;
+  background: white;
+  padding: 0 4px;
+}
+
+/* Move label up when input is focused or has value */
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 8px;
+  font-size: 0.75rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* Input focus border */
+.input-group input:focus {
+  border-color: #667eea;
+}
+
+/* Error message for inputs */
+.error {
+  color: #e74c3c;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  text-align: left;
+}
+
+/* Login button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 6px 12px rgba(102, 126, 234, 0.5);
+}
+
+button:disabled {
+  background: #a3a3a3;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+button:hover:not(:disabled) {
+  background: #5a6ddc;
+}
+
+/* General error message */
+.error-message {
+  margin-top: 1rem;
+  color: #e74c3c;
+  font-weight: 600;
+}
